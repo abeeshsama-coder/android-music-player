@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Music Player</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="theme">Theme</string>
+    <string name="colors">Colors</string>
+    <string name="equalizer">Equalizer</string>
+    <string name="bass_boost">Bass Boost</string>
+    <string name="virtualizer">3D Audio</string>
+    <string name="amplifier">Amplifier</string>
+    <string name="now_playing">Now Playing</string>
+    <string name="playlist">Playlist</string>
+</resources>
